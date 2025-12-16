@@ -7,11 +7,3 @@ compatibility_date = "2024-09-23"
 binding = "DB"
 database_name = "busphotosdb"
 database_id = "d2a3e0d5-4378-4f53-b507-1bb404dc3899"
-
-[observability]
-
-[observability.logs]
-enabled = true
-head_sampling_rate = 1
-invocation_logs = true
-persist = true
